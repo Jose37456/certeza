@@ -1,0 +1,22 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Language: es
+  All artifacts must be written in es.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Proyecto: certeza, laboratorio de matemáticas con resultados garantizados.
+  Stack: C++20, CMake, CTest. Sin internet ni librerías externas.
+  Invariante principal: todo intervalo devuelto contiene el valor real exacto.
+  Ante la duda, ensanchar el intervalo o dar un error; nunca estrecharlo sin
+  una justificación escrita.
+  Nunca usar -ffast-math ni /fp:fast.
+  Código e identificadores en inglés; comentarios y documentación en español.
+  Debe compilar en Linux (GCC) y Windows (MSVC).
+
+rules:
+  design:
+    - Justificar por qué cada algoritmo numérico conserva el invariante principal
+  tasks:
+    - Toda operación numérica nueva lleva una prueba contra un valor exacto o de mayor precisión
