@@ -52,3 +52,11 @@ En Claude Code, el ciclo de cada cambio es:
 1. `/openspec-propose "idea"`: crea la propuesta, la especificación y las tareas.
 2. `/openspec-apply-change`: implementa las tareas.
 3. `/openspec-archive-change`: incorpora la especificación y archiva el cambio.
+
+## Licencia
+
+Copyright (C) 2026 Jose37456
+
+Licencia dual: gratuita bajo [AGPL-3.0](LICENSE.txt), solo en su versión 3, o de
+pago para usarlo en software privado sin las obligaciones de la AGPL. Consulta
+[COMMERCIAL.md](COMMERCIAL.md).
