@@ -55,8 +55,4 @@ En Claude Code, el ciclo de cada cambio es:
 
 ## Licencia
 
-Copyright (C) 2026 Jose37456
-
-Licencia dual: gratuita bajo [AGPL-3.0](LICENSE.txt), solo en su versión 3, o de
-pago para usarlo en software privado sin las obligaciones de la AGPL. Consulta
-[COMMERCIAL.md](COMMERCIAL.md).
+[MIT](LICENSE.txt). Copyright (c) 2026 Jose37456
